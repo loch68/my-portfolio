@@ -137,6 +137,34 @@ export const PROJECTS: Project[] = [
       height: 908,
       caption: 'wedding photography & videography website',
     },
+    link: {
+      href: 'https://www.eternalessenceweddings.lk',
+      label: 'View website',
+      external: true,
+    },
+  },
+  {
+    id: 'tapdine',
+    index: '06',
+    title: 'Tapdine',
+    category: 'Restaurant & Food',
+    description:
+      'A food delivery and restaurant showcase website with menu browsing, order tracking, and user accounts.',
+    descriptionShort:
+      'Restaurant website with food delivery integration and menu display.',
+    tags: ['Next.js', 'React', 'TypeScript', 'Stripe'],
+    image: {
+      src: asset('images/projectImages/tapdine.png'),
+      alt: 'Tapdine restaurant website hero with food photography and ordering interface',
+      width: 2940,
+      height: 1662,
+      caption: 'tapdine.lk - food delivery showcase',
+    },
+    link: {
+      href: 'https://tapdine.lk',
+      label: 'Visit website',
+      external: true,
+    },
   },
 ];
 
