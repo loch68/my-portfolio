@@ -125,6 +125,7 @@ export const PROJECTS: Project[] = [
     index: '05',
     title: 'Eternal Essence Weddings',
     category: 'Wedding Photography',
+    status: { kind: 'live', label: 'Live' },
     description:
       "A photography-led wedding site for Pasindu Yashod's Sri Lankan studio, covering photography, film, seven album stories, packages and direct enquiries.",
     descriptionShort:
