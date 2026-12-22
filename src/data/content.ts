@@ -156,7 +156,7 @@ export const PROJECTS: Project[] = [
       'Digital menu SaaS with Next.js 16 and Supabase; three themes; organic modern design; three user surfaces — guest, owner, platform admin; fail-closed configuration.',
     tags: ['Next.js', 'React', 'TypeScript', 'Supabase'],
     image: {
-      src: asset('images/projectImages/tapdine.png'),
+      src: asset('images/projectImages/tapdie.webp'),
       alt: 'Tap&Dine digital menu SaaS — organic modern design, forest accent and sage surfaces, three user surfaces',
       width: 2940,
       height: 1662,
