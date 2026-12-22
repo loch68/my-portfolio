@@ -146,19 +146,20 @@ export const PROJECTS: Project[] = [
   {
     id: 'tapdine',
     index: '06',
-    title: 'Tapdine',
-    category: 'Restaurant & Food',
+    title: 'Tap&Dine',
+    category: 'Digital Menu',
+    status: { kind: 'construction', label: 'Under Construction' },
     description:
-      'A food delivery and restaurant showcase website with menu browsing, order tracking, and user accounts.',
+      'Multi-tenant digital-menu SaaS (late development) with Next.js 16 App Router, Supabase PostgreSQL + Auth, and three user surfaces — anonymous guest menus, owner/manager dashboard, and platform administration console. Demo layer uses fixture-only data; production-ready with RLS and fail-closed configuration.',
     descriptionShort:
-      'Restaurant website with food delivery integration and menu display.',
-    tags: ['Next.js', 'React', 'TypeScript', 'Stripe'],
+      'Digital menu SaaS with Next.js 16 and Supabase; three themes; organic modern design; three user surfaces — guest, owner, platform admin; fail-closed configuration.',
+    tags: ['Next.js', 'React', 'TypeScript', 'Supabase'],
     image: {
       src: asset('images/projectImages/tapdine.png'),
-      alt: 'Tapdine restaurant website hero with food photography and ordering interface',
+      alt: 'Tap&Dine digital menu SaaS — organic modern design, forest accent and sage surfaces, three user surfaces',
       width: 2940,
       height: 1662,
-      caption: 'tapdine.lk - food delivery showcase',
+      caption: 'Tap&Dine — multi-tenant digital-menu SaaS; under construction',
     },
     link: {
       href: 'https://tapdine.lk',
